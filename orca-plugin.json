@@ -4,6 +4,38 @@
   "name": "PM Pod｜鲸群",
   "version": "0.2.0",
   "description": "输入一个产品目标，自动组队、分阶段交付，在关键节点由你做决定。保留 13 个手动工作流和 3 份 Bot 模板。",
+  "author": {
+    "name": "FloraCat526",
+    "url": "https://github.com/FloraCat526"
+  },
+  "repository": "https://github.com/FloraCat526/PM-Pod",
+  "homepage": "https://github.com/FloraCat526/PM-Pod",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/team.png",
+    "alt": "PM Pod 离线演练根据注册目标安排两个阶段、六项分工和两个决策点。"
+  },
+  "screenshots": [
+    {
+      "path": "assets/workflows.png",
+      "alt": "工作流面板中的 13 个产品场景和双方案分工。",
+      "caption": "用同一个任务对比两套设计，等两版交齐后再评审。",
+      "theme": "light"
+    },
+    {
+      "path": "assets/decision.png",
+      "alt": "离线演练展示三个模拟报告摘要和产品经理的决策入口。",
+      "caption": "阅读阶段报告，决定继续还是退回修改。图中为模拟数据。",
+      "theme": "light"
+    },
+    {
+      "path": "assets/bots.png",
+      "alt": "产品情报员、用户洞察员和版本巡检员三份 Bot 配置模板。",
+      "caption": "先试跑一轮，再到 Orca 中设置日程。",
+      "theme": "light"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.312"
   },

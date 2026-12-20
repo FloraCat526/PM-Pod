@@ -34,15 +34,21 @@ PM Pod 是一款面向产品经理的 Orca 侧栏插件。输入产品目标后�
 
 ### 安装到 Orca
 
-在 Orca 1.4.312 或更高版本中启用插件，配置好 Agent。在包含 `orca-plugin.json` 的目录中运行以下命令，核对权限后按提示完成安装。
+在 Orca 1.4.312 或更高版本中，打开 **Settings → Plugins → Add plugin → From a Git URL**，粘贴下面的 Beta 版本链接，核对来源和权限后安装。
+
+```text
+https://github.com/FloraCat526/PM-Pod/releases/tag/v0.2.0
+```
+
+也可以解压插件包，在包含 `orca-plugin.json` 的目录中运行以下命令。
 
 ```sh
 orca plugin inspect . --json
 orca plugin install . --json
 ```
 
-选择工作区，打开侧栏的 **PM Pod → 目标组队**。输入目标，点击 **自动组队**，核对计划并勾选确认后点击 **启动第一阶段**。每个阶段结束时，团队都会等待你的决定。
+配置好 Agent，选择本地工作区，打开侧栏的 **PM Pod → 目标组队**。输入目标，点击 **自动组队**，核对计划并勾选确认后点击 **启动第一阶段**。每个阶段结束时，团队都会等待你的决定。
 
 > 插件以当前用户权限运行，读取工作区和 Agent 状态，使用私有存储保存进度。组队使用内置规则，启动 Agent 后可能消耗模型额度。交付物保存在工作区的 `.pm-pod/` 目录，请使用脱敏材料。
 
-[任务书示例](docs/example.md) · [Bot 配置指南](docs/bots.md)
+[任务书示例](docs/example.md) · [Bot 配置指南](docs/bots.md) · [MIT 许可证](LICENSE)
