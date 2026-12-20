@@ -1,0 +1,47 @@
+{
+  "manifestVersion": 2,
+  "id": "pm-pod",
+  "name": "PM Pod｜鲸群",
+  "version": "0.2.0",
+  "description": "输入一个产品目标，自动组队、分阶段交付，在关键节点由你做决定。保留 13 个手动工作流和 3 份 Bot 模板。",
+  "engines": {
+    "orca": ">=1.4.312"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "pm-pod",
+        "title": "PM Pod｜鲸群",
+        "icon": {
+          "path": "M2 9C5 4 11 4 15 9C17 11 18 12 20 11C20 9 21 8 23 8C23 11 22 12 21 13C19 18 13 20 8 18C4 17 2 14 2 9ZM2 11C5 13 9 14 12 12M7 9H7.1M19 12C17 12 16 10 16 8",
+          "mode": "stroke"
+        },
+        "entry": "panel/index.html",
+        "ui": "html",
+        "whenHidden": "keep"
+      }
+    ],
+    "events": [
+      {
+        "on": "agent.status.changed"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "agent:read"
+    },
+    {
+      "kind": "agent:launch"
+    },
+    {
+      "kind": "storage:own"
+    }
+  ]
+}
